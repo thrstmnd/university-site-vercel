@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <!-- 1. Название учебной информационной системы -->
+        <h1>Docker University</h1>
+        
+        <!-- 2. ФИО и группа студента -->
+        <p class="student-info">Студент: <strong>Бондарева А.Г.</strong> | Группа: <strong>4-МД-8</strong></p>
+        
+        <p>Учебный статический сайт информационной системы.</p>
+	<h2>Возможности системы</h2>
+<ul>
+    <li>Публикация учебных материалов</li>
+    <li>Просмотр новостей и объявлений кафедры</li>
+    <li>Доступ к информации через интернет</li>
+</ul>
+        <h2>Информация о проекте</h2>
+        <p>Структура страницы: HTML</p>
+        <p>Оформление: CSS</p>
+        <p>Интерактивность: JavaScript</p>
+        <!-- Версия приложения -->
+        <p>Версия приложения: <strong>3.0</strong></p>
+
+        <!-- 5. Кнопка -->
+        <button onclick="showMessage()">Проверить сайт</button>
+        <p id="result"></p>
+	<footer class="footer">
+   		 <p>Опубликовано на Firebase Hosting</p>
+	</footer>
+    </main>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerText =
+                "Сайт успешно работает!";
+        }
+    </script>
+</body>
+</html>
